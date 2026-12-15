@@ -1,0 +1,106 @@
+/* PATITAS UI KIT · Design system con CSS3 puro */
+:root {
+  --color-primary: #287a68;
+  --color-primary-dark: #1e5e51;
+  --color-secondary: #e9a45b;
+  --color-danger: #c84c55;
+  --color-success: #287a58;
+  --color-warning: #a96b16;
+  --color-error: #b8323c;
+  --color-text: #24332f;
+  --color-muted: #687873;
+  --color-surface: #ffffff;
+  --color-background: #f5f8f6;
+  --color-border: #dce6e1;
+  --font-family: "Segoe UI", Arial, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 10px 30px rgba(30, 65, 54, .09);
+  --focus-ring: 0 0 0 3px rgba(40, 122, 104, .22);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font-family); color: var(--color-text); background: var(--color-background); line-height: 1.6; }
+button, input, select, textarea { font: inherit; }
+a { color: var(--color-primary); }
+.container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.site-header { background: var(--color-surface); border-bottom: 1px solid var(--color-border); }
+.header-content, .brand, .site-header nav, .footer-content { display: flex; align-items: center; }
+.header-content { justify-content: space-between; min-height: 76px; }
+.brand { gap: 12px; color: var(--color-text); text-decoration: none; font-weight: 800; font-size: 1.15rem; }
+.brand-mark { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; color: white; background: var(--color-primary); }
+.brand-subtitle { display: block; color: var(--color-muted); font-size: .72rem; font-weight: 500; }
+.site-header nav { gap: 24px; }
+.site-header nav a { color: var(--color-muted); text-decoration: none; font-size: .92rem; font-weight: 600; }
+.site-header nav a:hover { color: var(--color-primary); }
+.hero { padding: 78px 0 66px; }
+.eyebrow { margin: 0 0 8px; color: var(--color-primary); font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { margin-bottom: 18px; font-size: clamp(2.35rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.055em; }
+h1 span { color: var(--color-primary); }
+.hero-copy { max-width: 620px; margin-bottom: 26px; color: var(--color-muted); font-size: 1.08rem; }
+.section { padding: 36px 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 20px; }
+.section-heading h2 { margin: 0; font-size: clamp(1.6rem, 3vw, 2rem); letter-spacing: -.03em; }
+.section-heading > p { max-width: 390px; margin: 0 0 4px; color: var(--color-muted); }
+
+/* Botones: clase base y modificadores */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border: 2px solid transparent; border-radius: var(--radius-sm); cursor: pointer; text-decoration: none; font-weight: 700; transition: background-color .18s ease, border-color .18s ease, transform .18s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible, a:focus-visible { outline: 3px solid rgba(40, 122, 104, .35); outline-offset: 3px; }
+.btn-primary { color: #fff; background: var(--color-primary); }
+.btn-primary:hover { background: var(--color-primary-dark); }
+.btn-secondary { color: var(--color-primary); background: #e8f2ee; border-color: #c9e0d7; }
+.btn-secondary:hover { background: #dcece5; }
+.btn-danger { color: #fff; background: var(--color-danger); }
+.btn-danger:hover { background: #a93842; }
+.button-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Formularios */
+.demo-panel, .form-card { padding: 24px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.form-card { box-shadow: var(--shadow-card); }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 20px; }
+.form-field { display: flex; flex-direction: column; gap: 7px; }
+.form-field-full { grid-column: 1 / -1; }
+.form-field label { font-size: .9rem; font-weight: 700; }
+.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 46px; padding: 11px 13px; color: var(--color-text); background: #fff; border: 1px solid #cbd8d2; border-radius: var(--radius-sm); transition: border-color .18s ease, box-shadow .18s ease; }
+.form-field textarea { resize: vertical; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #899791; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { outline: none; border-color: var(--color-primary); box-shadow: var(--focus-ring); }
+
+/* Tarjetas de animales */
+.animal-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.animal-card { overflow: hidden; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); transition: transform .2s ease, box-shadow .2s ease; }
+.animal-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(30, 65, 54, .14); }
+.animal-avatar { display: grid; place-items: center; min-height: 112px; font-size: 3rem; }
+.avatar-peach { background: #fff0e4; } .avatar-lilac { background: #f0eafa; } .avatar-mint { background: #e4f3eb; }
+.animal-card-content { padding: 18px; }
+.card-topline, .card-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.case-id, .animal-meta { color: var(--color-muted); font-size: .78rem; }
+.animal-card h3 { margin: 12px 0 0; font-size: 1.35rem; }
+.animal-meta { margin-bottom: 12px; }
+.animal-description { min-height: 70px; margin-bottom: 18px; color: var(--color-muted); font-size: .9rem; }
+.card-footer { padding-top: 13px; border-top: 1px solid var(--color-border); font-size: .82rem; }
+.card-footer a { font-weight: 700; text-decoration: none; }
+.status { font-weight: 700; }
+.status-open { color: var(--color-error); } .status-review { color: var(--color-warning); } .status-ready { color: var(--color-success); }
+
+/* Badges de urgencia y estado */
+.badge { display: inline-flex; align-items: center; width: fit-content; padding: 5px 10px; border-radius: 999px; font-size: .72rem; font-weight: 800; line-height: 1.4; }
+.badge-high, .badge-error { color: #a72f39; background: #fde9e9; }
+.badge-medium, .badge-warning { color: #87540e; background: #fff2d9; }
+.badge-low, .badge-success { color: #206647; background: #e3f4e9; }
+.badge-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.site-footer { margin-top: 50px; padding: 22px 0; background: #eaf1ed; }
+.footer-content { justify-content: space-between; gap: 16px; color: var(--color-muted); font-size: .82rem; }
+.footer-content p { margin: 0; }
+@media (max-width: 800px) { .animal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .section-heading { align-items: start; flex-direction: column; gap: 8px; } }
+@media (max-width: 560px) {
+  .container { width: min(100% - 28px, 1120px); }
+  .header-content { align-items: flex-start; flex-direction: column; justify-content: center; gap: 12px; padding: 14px 0; }
+  .site-header nav { gap: 16px; } .hero { padding: 52px 0 42px; }
+  .form-grid, .animal-grid { grid-template-columns: 1fr; } .form-field-full { grid-column: auto; }
+  .demo-panel, .form-card { padding: 17px; } .footer-content { align-items: flex-start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
