@@ -1,59 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="UI Kit para rescate y adopción animal">
-  <title>Patitas | UI Kit</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Panel principal del sistema de Control de Rescate y Adopción.">
+<title>Inicio | Control de Rescate y Adopción</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header"><div class="container header-content">
-  <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">♥</span><span>Patitas<span class="brand-subtitle">Rescate y adopción</span></span></a>
-  <nav aria-label="Navegación principal"><a href="#componentes">Componentes</a><a href="#formulario">Registrar caso</a></nav>
-</div></header>
-<main class="container">
-  <section class="hero"><p class="eyebrow">Biblioteca de componentes · UI Kit</p>
-    <h1>Una segunda oportunidad<br><span>comienza aquí.</span></h1>
-    <p class="hero-copy">Componentes visuales reutilizables para organizar rescates, dar seguimiento a casos y facilitar adopciones responsables.</p>
-    <a class="btn btn-primary" href="#componentes">Explorar componentes</a>
-  </section>
-  <section id="componentes" class="section">
-    <div class="section-heading"><div><p class="eyebrow">01 · Acciones</p><h2>Botones</h2></div><p>Acciones principales, alternativas y acciones delicadas.</p></div>
-    <div class="demo-panel button-row">
-      <button class="btn btn-primary" type="button">Registrar rescate</button>
-      <button class="btn btn-secondary" type="button">Ver detalles</button>
-      <button class="btn btn-danger" type="button">Cerrar caso</button>
-    </div>
-  </section>
-  <section id="formulario" class="section">
-    <div class="section-heading"><div><p class="eyebrow">02 · Datos</p><h2>Formulario</h2></div><p>Campos con etiquetas visibles y estados de foco claros.</p></div>
-    <form class="form-card" action="#" method="get">
-      <div class="form-grid">
-        <div class="form-field"><label for="animal-name">Nombre del animal</label><input id="animal-name" name="animal-name" type="text" placeholder="Ej. Luna"></div>
-        <div class="form-field"><label for="animal-type">Tipo de animal</label><select id="animal-type" name="animal-type"><option value="">Selecciona una opción</option><option>Perro</option><option>Gato</option><option>Otro</option></select></div>
-        <div class="form-field form-field-full"><label for="case-description">Descripción del caso</label><textarea id="case-description" name="case-description" rows="3" placeholder="Describe brevemente la situación..."></textarea></div>
-      </div>
-      <button class="btn btn-primary" type="submit">Guardar información</button>
-    </form>
-  </section>
-  <section class="section">
-    <div class="section-heading"><div><p class="eyebrow">03 · Información</p><h2>Tarjetas de animales</h2></div><p>Contenedores para resumir los datos de cada rescate.</p></div>
-    <div class="animal-grid">
-      <article class="animal-card"><div class="animal-avatar avatar-peach" aria-hidden="true">🐶</div><div class="animal-card-content">
-        <div class="card-topline"><span class="badge badge-high">Urgencia alta</span><span class="case-id">#RS-024</span></div><h3>Max</h3><p class="animal-meta">Perro · Adulto · Macho</p><p class="animal-description">Encontrado cerca del parque central. Necesita valoración veterinaria.</p><div class="card-footer"><span class="status status-open">● En atención</span><a href="#formulario">Ver caso →</a></div>
-      </div></article>
-      <article class="animal-card"><div class="animal-avatar avatar-lilac" aria-hidden="true">🐱</div><div class="animal-card-content">
-        <div class="card-topline"><span class="badge badge-medium">Urgencia media</span><span class="case-id">#RS-025</span></div><h3>Mila</h3><p class="animal-meta">Gata · Joven · Hembra</p><p class="animal-description">Rescatada en una zona residencial. Se encuentra en observación.</p><div class="card-footer"><span class="status status-review">● En observación</span><a href="#formulario">Ver caso →</a></div>
-      </div></article>
-      <article class="animal-card"><div class="animal-avatar avatar-mint" aria-hidden="true">🐕</div><div class="animal-card-content">
-        <div class="card-topline"><span class="badge badge-low">Urgencia baja</span><span class="case-id">#RS-026</span></div><h3>Rocky</h3><p class="animal-meta">Perro · Adulto · Macho</p><p class="animal-description">Está recuperado y listo para iniciar su proceso de adopción.</p><div class="card-footer"><span class="status status-ready">● Disponible</span><a href="#formulario">Ver caso →</a></div>
-      </div></article>
-    </div>
-  </section>
-  <section class="section"><div class="section-heading"><div><p class="eyebrow">04 · Estados</p><h2>Badges y alertas</h2></div><p>Identificación rápida de prioridad y estado del caso.</p></div>
-    <div class="demo-panel badge-demo"><span class="badge badge-high">Urgencia alta</span><span class="badge badge-medium">Urgencia media</span><span class="badge badge-low">Urgencia baja</span><span class="badge badge-success">Adopción completada</span><span class="badge badge-warning">Pendiente de revisión</span><span class="badge badge-error">Requiere atención</span></div>
-  </section>
+<header class="site-header"><div class="container header-content"><div><p class="eyebrow">Panel de administración</p><h1>Control de Rescate y Adopción</h1><p class="header-subtitle">Gestión y seguimiento de animales rescatados</p></div><span class="header-mark" aria-hidden="true">🐾</span></div></header>
+<nav class="site-nav" aria-label="Navegación principal"><div class="container"><ul class="nav-list"><li><a href="index.html" aria-current="page">Inicio</a></li><li><a href="reportar.html">Reportar animal</a></li><li><a href="rescates.html">Casos registrados</a></li></ul></div></nav>
+<main class="container page-content">
+<section class="welcome panel" aria-labelledby="bienvenida"><div><p class="eyebrow">Bienvenido al refugio</p><h2 id="bienvenida">Cada rescate cuenta</h2><p>Este sistema permite registrar animales rescatados, consultar los casos y dar seguimiento a sus necesidades.</p><a class="button button-primary" href="reportar.html">Registrar un rescate</a></div><div class="welcome-art" aria-hidden="true">🐶 🐱</div></section>
+<section class="section-block" aria-labelledby="resumen"><div class="section-heading"><div><p class="eyebrow">Vista general</p><h2 id="resumen">Resumen del refugio</h2></div><a class="text-link" href="rescates.html">Ver todos los casos</a></div>
+<div class="stats-grid"><article class="stat-card"><span class="stat-icon">🐾</span><h3>Animales registrados</h3><p class="stat-number">3</p><p class="muted">Casos de ejemplo en el listado</p></article><article class="stat-card"><span class="stat-icon">🩺</span><h3>Urgencia alta</h3><p class="stat-number">1</p><p class="muted">Caso que requiere atención prioritaria</p></article><article class="stat-card"><span class="stat-icon">💚</span><h3>Cómo contribuir</h3><p class="muted">Si encontraste un animal que necesita ayuda, registra el caso para facilitar su seguimiento.</p><a class="text-link" href="reportar.html">Ir al formulario</a></article></div></section>
 </main>
-<footer class="site-footer"><div class="container footer-content"><p><strong>Patitas</strong> · UI Kit para rescate y adopción animal</p><p>Diseñado con HTML5 y CSS3 puro.</p></div></footer>
+<footer class="site-footer"><div class="container footer-content"><address>Contacto: <a href="mailto:contacto@refugio-ejemplo.org">contacto@refugio-ejemplo.org</a></address><p><small>&copy; 2026 Control de Rescate y Adopción. Proyecto académico.</small></p></div></footer>
 </body></html>
