@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Formulario para registrar un animal rescatado."><title>Reportar animal | Control de Rescate y Adopción</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="container header-content"><div><p class="eyebrow">Registro de un nuevo rescate</p><h1>Control de Rescate y Adopción</h1><p class="header-subtitle">Ayúdanos a conocer cada caso</p></div><span class="header-mark" aria-hidden="true">🐾</span></div></header>
+<nav class="site-nav" aria-label="Navegación principal"><div class="container"><ul class="nav-list"><li><a href="index.html">Inicio</a></li><li><a href="reportar.html" aria-current="page">Reportar animal</a></li><li><a href="rescates.html">Casos registrados</a></li></ul></div></nav>
+<main class="container page-content narrow-content"><section class="panel form-panel" aria-labelledby="titulo-formulario"><div class="section-heading"><div><p class="eyebrow">Nuevo registro</p><h2 id="titulo-formulario">Formulario de ingreso</h2></div><span class="status-badge status-info">Formulario</span></div>
+<p class="muted">Completa los datos disponibles. Los campos marcados como obligatorios deben llenarse antes de enviar.</p>
+<form action="#" method="post" class="rescue-form"><fieldset><legend>Datos del animal rescatado</legend><div class="form-grid">
+<div class="form-field form-field-full"><label for="nombre">Título del caso o nombre provisional</label><input type="text" id="nombre" name="nombre" maxlength="100" placeholder="Ej. Luna" required></div>
+<div class="form-field"><label for="categoria">Categoría</label><select id="categoria" name="categoria" required><option value="">Selecciona una categoría</option><option value="perros">Perros</option><option value="gatos">Gatos</option><option value="fauna-silvestre">Fauna silvestre</option></select></div>
+<div class="form-field"><label for="fecha">Fecha del rescate</label><input type="date" id="fecha" name="fecha"></div>
+<fieldset class="form-field form-field-full urgency-field"><legend>Nivel de urgencia médica</legend><div class="radio-grid"><label class="radio-option"><input type="radio" name="urgencia" value="alta" required> Alta</label><label class="radio-option"><input type="radio" name="urgencia" value="media"> Media</label><label class="radio-option"><input type="radio" name="urgencia" value="baja"> Baja</label></div></fieldset>
+<div class="form-field form-field-full"><label for="descripcion">Descripción del estado en que se encontró</label><textarea id="descripcion" name="descripcion" rows="6" maxlength="1500" placeholder="Describe la situación del animal..." required></textarea></div>
+</div></fieldset><div class="form-actions"><button class="button button-primary" type="submit">Enviar reporte</button><button class="button button-secondary" type="reset">Limpiar formulario</button></div></form></section></main>
+<footer class="site-footer"><div class="container footer-content"><address>Contacto: <a href="mailto:contacto@refugio-ejemplo.org">contacto@refugio-ejemplo.org</a></address><p><small>&copy; 2026 Control de Rescate y Adopción. Proyecto académico.</small></p></div></footer>
+</body></html>

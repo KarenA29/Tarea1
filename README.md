@@ -1,67 +1,31 @@
-# Patitas UI Kit
-
-Biblioteca de componentes reutilizables para un sistema de gestión de rescates y adopciones animales. Construida con **HTML5 y CSS3 puro**, sin frameworks ni dependencias externas.
+# Sistema de Rescate y Adopción – Diseño responsivo
 
 ## Archivos
-- `index.html`: demostración de los componentes.
-- `style.css`: variables, estilos y reglas responsive.
-- `README.md`: documentación y guía de uso.
+- `index.html`: Dashboard.
+- `reportar.html`: formulario de reporte.
+- `rescates.html`: listado de casos.
+- `style.css`: hoja de estilos compartida.
 
-## Visualización
-1. Descargue o clone el repositorio.
-2. Abra `index.html` en un navegador moderno.
-3. Modifique `style.css` para personalizar los estilos.
+## Requisitos implementados
+Las tres páginas enlazan `style.css` en el `<head>`. La hoja utiliza CSS3 puro, Flexbox y CSS Grid para organizar encabezados, navegación, tarjetas, formularios, tablas y pie de página. Incluye media queries para tablets (hasta 800px) y móviles (hasta 600px). La tabla usa desplazamiento horizontal cuando la pantalla es estrecha.
 
-## Design System
-Las variables globales están en `:root`: `--color-primary`, `--color-secondary`, `--color-success`, `--color-danger`, `--color-error` y `--color-warning`. También se definen colores de texto, superficies, bordes, radios, sombras y foco. Se aplica `box-sizing: border-box` globalmente.
+No se utiliza Bootstrap, Tailwind ni otro framework CSS.
 
-## Componentes y ejemplos
+## Probar
+Abre `index.html` en un navegador y navega entre las tres páginas.
 
-### Botones
-Clases: `.btn`, `.btn-primary`, `.btn-secondary`, `.btn-danger`.
-```html
-<button class="btn btn-primary" type="button">Registrar rescate</button>
-```
-
-### Formularios
-Agrupe etiqueta y control mediante `.form-field`. Asocie `label` e `input` con `for` e `id`.
-```html
-<div class="form-field">
-  <label for="nombre">Nombre del animal</label>
-  <input id="nombre" name="nombre" type="text">
-</div>
-```
-
-### Tarjetas
-Use `.animal-card` como contenedor, `.animal-avatar` para el área visual y `.animal-card-content` para la información.
-
-### Badges
-Urgencias: `.badge-high`, `.badge-medium`, `.badge-low`. Estados: `.badge-success`, `.badge-warning`, `.badge-error`.
-
-## Accesibilidad y responsive
-Los campos tienen etiquetas asociadas, los controles muestran foco, el estado se comunica con texto además de color y las media queries reorganizan la cuadrícula para tabletas y móviles. Se respeta `prefers-reduced-motion`.
-
-## Flujo Git sugerido
-Reemplace `USUARIO` y `REPOSITORIO` por los valores reales de GitHub:
+## Git: rama solicitada
+Desde la carpeta del repositorio:
 ```bash
-git init
-git switch -c feature/ui-kit
-git add index.html style.css README.md
-git commit -m "feat: crear UI Kit para rescate animal"
-git remote add origin https://github.com/USUARIO/REPOSITORIO.git
-git push -u origin feature/ui-kit
 git switch develop
 git pull origin develop
-git merge --no-ff feature/ui-kit -m "merge: integrar UI Kit en develop"
-git push origin develop
+git switch -c feature/responsive-layout
 ```
-Si `develop` aún no existe, créela y publíquela desde la rama base acordada antes de fusionar.
+Si la rama ya existe localmente, usa `git switch feature/responsive-layout` en lugar de crearla.
 
-## Evidencias que debe incorporar al informe
-1. Captura del UI Kit abierto en el navegador.
-2. Capturas del código `index.html` y `style.css` en el editor.
-3. Captura de terminal con rama, `git add`, commit y `git push`.
-4. Captura de GitHub mostrando repositorio y archivos publicados.
-5. Captura de la rama `feature/ui-kit` y su fusión hacia `develop`.
-
-Las capturas deben ser auténticas y corresponder a la ejecución real.
+Después de copiar/reemplazar los archivos:
+```bash
+git add index.html reportar.html rescates.html style.css README.md
+git commit -m "Implementar diseño responsivo en páginas del sistema"
+git push -u origin feature/responsive-layout
+```
